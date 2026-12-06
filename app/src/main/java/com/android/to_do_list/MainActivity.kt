@@ -318,12 +318,13 @@ class MainActivity : AppCompatActivity() {
 
     private fun showAddTaskSheet(dateKey: String, existingTask: Task? = null) {
         val dialog = BottomSheetDialog(this)
-        val sheet = layoutInflater.inflate(R.layout.sheet_add_task, null)
-        val heading = sheet.findViewById<TextView>(R.id.task_sheet_heading)
-        val titleInput = sheet.findViewById<TextInputEditText>(R.id.task_title_input)
-        val titleLayout = sheet.findViewById<TextInputLayout>(R.id.task_title_layout)
-        val notesInput = sheet.findViewById<TextInputEditText>(R.id.task_notes_input)
-        val saveButton = sheet.findViewById<TextView>(R.id.save_task_button)
+        dialog.setContentView(R.layout.sheet_add_task)
+
+        val heading = checkNotNull(dialog.findViewById<TextView>(R.id.task_sheet_heading))
+        val titleInput = checkNotNull(dialog.findViewById<TextInputEditText>(R.id.task_title_input))
+        val titleLayout = checkNotNull(dialog.findViewById<TextInputLayout>(R.id.task_title_layout))
+        val notesInput = checkNotNull(dialog.findViewById<TextInputEditText>(R.id.task_notes_input))
+        val saveButton = checkNotNull(dialog.findViewById<TextView>(R.id.save_task_button))
 
         // The same form opens blank for Add and prefilled for Edit.
         if (existingTask != null) {
@@ -332,8 +333,6 @@ class MainActivity : AppCompatActivity() {
             notesInput.setText(existingTask.getNotes())
             saveButton.text = "Save changes"
         }
-
-        dialog.setContentView(sheet)
 
         dialog.setOnShowListener {
             // Give the form room to scroll when the keyboard opens.

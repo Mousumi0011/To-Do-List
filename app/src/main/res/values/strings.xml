@@ -1,3 +1,21 @@
 <resources>
     <string name="app_name">To-Do-List</string>
+    <string name="today_heading">Today</string>
+    <string name="sample_date">Thursday, December 3</string>
+    <string name="sample_progress">1 of 3 tasks complete</string>
+    <string name="choose_date">Choose date</string>
+    <string name="back_to_today">Back to Today</string>
+    <string name="add_task_action">+ Add task</string>
+    <string name="empty_tasks_title">No tasks for this day</string>
+    <string name="empty_tasks_message">Tap Add task to plan something for this day.</string>
+    <string name="pending_heading">Pending</string>
+    <string name="sample_review_notes">Review meeting notes</string>
+    <string name="sample_pick_up_groceries">Pick up groceries</string>
+    <string name="completed_heading">Completed</string>
+    <string name="sample_plan_the_day">Plan the day</string>
+    <string name="app_tagline">Smart plans. Smooth days.</string>
+    <string name="add_task_heading">Add task</string>
+    <string name="task_title_hint">Task title</string>
+    <string name="task_notes_hint">Notes (optional)</string>
+    <string name="save_task">Save task</string>
 </resources>

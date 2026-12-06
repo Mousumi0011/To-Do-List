@@ -16,7 +16,7 @@
             android:id="@+id/task_sheet_heading"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Add task"
+            android:text="@string/add_task_heading"
             android:textAppearance="?attr/textAppearanceHeadlineSmall"
             android:textColor="?attr/colorOnSurface" />
 
@@ -26,7 +26,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:hint="Task title">
+            android:hint="@string/task_title_hint">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/task_title_input"
@@ -43,7 +43,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:hint="Notes (optional)">
+            android:hint="@string/task_notes_hint">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/task_notes_input"
@@ -64,7 +64,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:minHeight="48dp"
-            android:text="Save task"
+            android:text="@string/save_task"
             android:textAllCaps="false"
             android:textColor="#FFFFFF"
             app:backgroundTint="#B91C1C" />
