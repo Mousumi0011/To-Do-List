@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="prev_day_arrow" type="id" />
+    <item name="next_day_arrow" type="id" />
+</resources>
